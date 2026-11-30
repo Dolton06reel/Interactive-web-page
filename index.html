@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>My Interactive Portfolio</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <h2>Welcome!</h2>
+            <p id="welcomeMessage">Click the button below to learn more about me.</p>
+            <button id="messageButton" type="button">Click Me!</button>
+        </section>
+
+        <section class="color-section">
+            <h2>Try Changing the Color</h2>
+            <p>Type something below to change this message's appearance.</p>
+            <label for="colorInput">Type here:</label>
+            <input type="text" id="colorInput" placeholder="Start typing...">
+            <p id="colorMessage">Your typing will change this section's appearance!</p>
+        </section>
+
+        <section class="list-section">
+            <h2>My Favorite Things</h2>
+            <p>Add your favorite things to the list below. You can also remove items.</p>
+            <label for="itemInput">Favorite thing:</label>
+            <input type="text" id="itemInput" placeholder="Enter a favorite thing...">
+            <button id="addButton" type="button">Add Item</button>
+            <p id="listFeedback" class="feedback" aria-live="polite"></p>
+            <ul id="favoriteList">
+                <li>Gaming <button class="removeButton" type="button">Remove</button></li>
+                <li>Technology <button class="removeButton" type="button">Remove</button></li>
+                <li>Learning HTML <button class="removeButton" type="button">Remove</button></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Dolton | Interactive Web Design Project</p>
+    </footer>
+</body>
+</html>

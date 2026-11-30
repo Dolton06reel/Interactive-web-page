@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8eaf6;
+    color: #222222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #292d5e;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+    color: #292d5e;
+}
+
+button {
+    background-color: #393f85;
+    color: #ffffff;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: #555db0;
+}
+
+input {
+    display: block;
+    padding: 12px;
+    width: 100%;
+    max-width: 350px;
+    border: 2px solid #777777;
+    border-radius: 5px;
+    margin-top: 6px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: 3px solid #9aa2ff;
+    border-color: #292d5e;
+}
+
+#colorMessage {
+    padding: 15px;
+    border-radius: 5px;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+#favoriteList {
+    padding-left: 25px;
+}
+
+#favoriteList li {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #eeeeff;
+    border-radius: 5px;
+}
+
+.removeButton {
+    margin: 0 0 0 10px;
+    padding: 6px 10px;
+    background-color: #8b2525;
+}
+
+.removeButton:hover,
+.removeButton:focus-visible {
+    background-color: #641919;
+}
+
+.feedback {
+    min-height: 1.5em;
+    color: #292d5e;
+}
+
+footer {
+    background-color: #292d5e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
